@@ -1,0 +1,112 @@
+:root{
+    --primary-color: #C09F80;
+    --secondary-color: #F6E7CB;
+    --text-color: #1C1C1C;  
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', 'Montserrat' , serif;
+}
+.header{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;
+        background: var(--primary-color);
+}
+.logo{
+    display: flex;
+    align-items: center;
+    width: 20%;
+}
+.logo a>img{
+    width: 80px;
+}
+.logo>h1{
+    font-size: 40px;
+    color: var(--text-color);
+    
+}
+.searchbar{
+    border: 0.1px solid black;
+    display: flex;
+    align-items: center;
+    width: 25%;
+    gap: 5px;
+    margin: 0;
+    padding: 5px 10px;
+    color:  var(--text-color);
+     
+}
+.searchbar>input{
+    width: 80%;
+    border: none;
+    outline: none;
+    background: transparent;
+}
+.searchbar>input::placeholder{
+    color: var(--text-color);
+    opacity: 1;
+}
+.searchbar>button{
+    width: 100px;
+    padding: 2px 5px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+    background: var(--text-color);
+    cursor: pointer;
+}
+.searchbar>button:hover{
+        background: white;
+        color: var(--text-color);
+}
+.nav{
+    width: 50%;
+    display: flex;
+}
+.nav>ul{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+    
+}
+.nav ul li a{
+        text-decoration: none;
+        color: white;
+        padding: 8px 12px;
+        font-size: 20px;
+        font-weight: bold;        
+}
+.nav button{
+    width: 120px;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 8px 0;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+    background: var(--text-color);
+}
+
+.searchbar>button:hover,
+.nav button:hover{
+        background: white;
+        color: var(--text-color);}
+.nav ul li a:hover,
+.nav ul li a:active{
+    background: var(--text-color);
+    color: white;
+    border-radius: 5px;
+    font-size: 22px;
+
+
+}
